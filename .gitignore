@@ -1,0 +1,37 @@
+# Sensitive & Credential Files
+.env
+.env.*
+*.pfx
+*.key
+*.pem
+*.p12
+*.snk
+*.cer
+*.crt
+*secret*
+*credential*
+
+# Databases (may contain user credentials & sensitive records)
+*.db
+*.sqlite
+*.sqlite3
+
+# Visual Studio & .NET Build Artifacts
+.vs/
+bin/
+obj/
+packages/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Temporary / Render Folders
+.docx_render/
+.docx_render_revisi/
+~$*
